@@ -7,7 +7,7 @@
 <a href="https://github.com/ak6580123">
 <img src="https://img.shields.io/badge/GitHub-ak6580123-181717?style=flat-square&logo=github"/>
 </a>
-<a href="https://www.linkedin.com">
+<a href="[https://www.linkedin.com](https://in.linkedin.com/in/adarsh-koshy-06320a32b)">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin"/>
 </a>
 <a href="mailto:your@email.com">
